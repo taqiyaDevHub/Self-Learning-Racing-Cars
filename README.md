@@ -11,7 +11,12 @@ This project is a **modified version** of [NeuralNetworkRacing](https://github.c
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). It is shared here for **non-commercial, educational use only**.
 Every change compared to the original is listed in [CHANGES.md](CHANGES.md).
 
-Modified by: **Your Name** (replace with your name)
+Modified by:
+- Fiza Zahid
+- Syeda Taqiya Noman
+- Jawerya Shafi
+- Mehwish Nawaz
+- Muskan Maheshwari Rai
 
 ## Features
 
