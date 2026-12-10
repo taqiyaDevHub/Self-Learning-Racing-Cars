@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editors / IDEs
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Your own training runs (example_logs/ is kept on purpose)
+logs/
+
+# Zips
+*.zip
+
+tiles/NOT DONE/

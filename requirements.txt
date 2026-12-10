@@ -1,0 +1,4 @@
+pyglet==1.5.29
+numpy
+pillow
+matplotlib

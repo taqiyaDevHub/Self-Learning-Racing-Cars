@@ -1,0 +1,17 @@
+{
+    "width": 1280,
+    "height": 720,
+    "friction": 0.1,
+    "render_timestep": 0.025,
+    "timeout_seconds": 30,
+
+    "population": 40,
+    "mutation_rate": 0.6,
+
+    "elite_count": 0,
+    "parents_count": 3,
+    "crossover_rate": 0.5,
+    "bias_mutation_scale": 0.3,
+
+    "log_folder": "logs"
+}
