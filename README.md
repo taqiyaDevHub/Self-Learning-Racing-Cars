@@ -55,8 +55,8 @@ to 91 in generation 25.
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/taqiyaDevHub/Self-Learning-Racing-Cars.git
+cd Self-Learning-Racing-Cars
 
 # create and activate a virtual environment (recommended)
 python -m venv venv
